@@ -4,7 +4,7 @@
 
 **See a competitor's marketing you like. Understand how it works, and why, from evidence.**
 
-![version](https://img.shields.io/badge/version-1.7.0-blue) ![license](https://img.shields.io/badge/license-MIT-yellow) ![agent skill](https://img.shields.io/badge/agent%20skill-Claude%20Code-8A2BE2)
+![version](https://img.shields.io/badge/version-1.8.0-blue) ![license](https://img.shields.io/badge/license-MIT-yellow) ![agent skill](https://img.shields.io/badge/agent%20skill-Claude%20Code-8A2BE2)
 
 [Quick start](#quick-start) · [What you get](#what-you-get) · [What it does](#what-it-does) · [Ask it](#ask-it) · [Rules](#rules-it-follows) · [Layout](#layout) · [Feedback](#feedback)
 
@@ -87,7 +87,9 @@ How a run goes:
 - **Reconstruction, not just inventory**: 2-3 rival hypotheses per key choice and the evidence that separates them, "why they chose it" kept apart from "why it works", a step-by-step blueprint, the test log rebuilt from stopped ads where the library shows them, and predictions checked at the next snapshot.
 - **Competitors named when in scope**: 2-4 at top level; the full comparison only if you ask.
 - **Compare and monitor**: competitor matrix, monthly snapshots and diffs.
-- **Evidence tools**: `tag-scan.js` (tags and form vendors on any page) and `gads_map.py` (read-only Google Ads account map).
+- **Evidence tools**: `tag-scan.js` (tags and form vendors on any page), `gtm_scan.py` (tags configured inside Google Tag Manager) and `gads_map.py` (read-only Google Ads account map).
+- **Checks its own paperwork**: `check_report.py` flags claims without evidence, IDs missing from the ledger and hypotheses without a rival. It checks form, not truth.
+- **Treats what it reads as data**: instructions hidden in a page, ad or review are reported, not followed.
 - **Summary first, then drill down**: inventory of ads, pages and channels; deep dives only where a question is open.
 - **Answers 12 questions**, each with the reason behind the choice: structure, budget, audience, visual creative, copy, angle and offer, credibility, funnel, tracking, organic communication, reputation, who runs it.
 - **Bounded claims**: "no Google ads found for example.com, US, last 30 days", never "they don't do Google".
@@ -129,8 +131,11 @@ skills/reverse-engineering-marketing/
   scripts/
     tag-scan.js            read-only tag and form scan (browser)
     gads_map.py            read-only Google Ads map (GAQL)
+    gtm_scan.py            tags configured in public GTM containers
+    check_report.py        checks that every claim points to evidence
 examples/sample-report.md  full sample report (fictional)
 evals/scenarios.md         test prompts and expected behaviour
+tests/                     unit tests for the scripts
 ```
 
 ## Feedback

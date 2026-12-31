@@ -34,6 +34,8 @@ A structure audit without the words is half an analysis. Report:
 - Meta: `fbq`, `connect.facebook.net/.../fbevents.js`, `facebook.com/tr?id=`.
 - Google: `GTM-`, `G-` (GA4), `AW-` (Ads); Consent Mode = `gcs=` parameter.
 - TikTok: `ttq`, `analytics.tiktok.com`.
+- Reddit, X, Pinterest, Snapchat, Microsoft Ads: `tag-scan.js` checks them too. A pixel means intent or past use, not active ads: only an ad library shows those.
+- Inside GTM: `python3 scripts/gtm_scan.py GTM-XXXX` lists the tags configured in the public container. Configured is not firing: write "configured in GTM-XXXX", and "loads" only if `tag-scan.js` saw it.
 - Absence: write the page checked + consent state; the tag may be on the thank-you page or inside GTM.
 - Conversions API and server-side: invisible from outside -> UNKNOWN (unless Events Manager access).
 

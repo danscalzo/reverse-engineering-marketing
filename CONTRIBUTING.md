@@ -12,6 +12,8 @@ Thanks for helping. This is an early version, so small, concrete contributions a
 2. Keep pull requests small: one change, one reason.
 3. Run the prompts in `evals/scenarios.md` that your change touches and say what happened.
 
+4. Changed a script? Run `python3 -m unittest discover tests`.
+
 ## Rules for content
 - No real client data, no personal data, no private account details. Examples must be fictional or fully public.
 - Mark market facts `[V]` only if you read the official page; otherwise `[NV]`.

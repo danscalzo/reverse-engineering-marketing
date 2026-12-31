@@ -26,6 +26,15 @@ Change: Meta ended political/social-issue ads in the EU from 2025-10-06 [3P].
 | robots.txt / sitemap.xml | Hidden funnel pages (/thank-you, /lp-) | [STD] |
 | Google operators | Landing variants | `site:domain inurl:lp`, `"powered by" site:domain` |
 
+### Optional collector: REM
+[REM](https://github.com/dansugc/reverse-engineer-marketing) (third party, MIT, needs Node 22+; version 0.2.0: options read in its source 2026-12-31, command below not run [NV]) collects website, tags, sitemap and Wayback history in one call. Offer it only when the site is in scope; it downloads and runs outside code, so get the user's OK first. Everything works without it.
+```bash
+npx -y reverse-engineer-marketing@0.2.0 <domain> --json --only website,seo,history > <subject>-evidence/E0X-rem.json
+```
+- **Without a Scrape Creators key.** That key adds ad libraries and social profiles through a third-party scraper, outside this skill's guardrails: read those by hand (section 1).
+- Its evidence numbers (E1, E2) are not yours: save the file under one ledger ID and cite "E0X, REM E7". `observation` = OBSERVED, `derivation` = DERIVED, its `unknowns` = UNKNOWN.
+- Its scorecard is a reading, not evidence. Verify by hand anything a key choice depends on.
+
 ## 3. Traffic and SEO (free, honest)
 - Similarweb public page: estimated visits, channels, technologies, about 3 months. It is a model: write "estimate (Similarweb)". Small local sites often have no data [NV].
 - Semrush free: 10 reports per day [V]. Ahrefs free tools: top 20 backlinks [V]. Google Trends and Keyword Planner for branded demand and seasonality.

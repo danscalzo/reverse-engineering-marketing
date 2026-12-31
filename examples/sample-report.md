@@ -73,7 +73,7 @@ All fictional.
 | Sample Motion | Subscription e-bikes | "Cancel anytime", monthly rental | 9 |
 
 What they do that Example Cycles does not: Acme Wheels runs constant discounts; Sample Motion lets people rent instead of buy. What only Example Cycles does: the free test ride as a second door.
-Counts come from page-level searches with identical filters. Deeper comparison on request.
+Counts come from page-level searches with identical filters [E12]. Deeper comparison on request.
 
 ## Reconstruction
 | Key choice | Rival hypotheses | Evidence that separates them | Leading (class, IDs) | Prediction (date) |

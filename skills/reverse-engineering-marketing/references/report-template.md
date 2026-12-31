@@ -1,6 +1,6 @@
 # Report template
 
-File: `<output folder>/<subject>-<topic>-<YYYY-MM-DD>.md`. Write in the user's language. Keep it short; the ledger carries the detail.
+File: `<output folder>/<subject>-<topic>-<YYYY-MM-DD>.md`. Write in the user's language, but keep the evidence IDs (E01), the four class words (OBSERVED, DERIVED, INFERRED, UNKNOWN), H1 / H2 and the ledger's `ID` header in English: `scripts/check_report.py` reads them. Keep it short; the ledger carries the detail.
 
 ```markdown
 # <Subject> · marketing reverse engineering (<date>)
