@@ -59,7 +59,9 @@ A report where every line can be checked.
 
 **[Read the full sample report](examples/sample-report.md)** (fictional retailer, every name and number invented): the 12 questions, the last 10 posts, the site copy, the competitors, the verdict and the evidence ledger.
 
-An extract from its ledger:
+**[Ten real companies](examples/real/README.md)**, read on 2026-12-31 at quick depth from public sources: [Allbirds](examples/real/allbirds.md), [Grind](examples/real/grind.md), [Gymshark](examples/real/gymshark.md), [HelloFresh UK](examples/real/hellofresh-uk.md), [Huel](examples/real/huel.md), [Mailchimp](examples/real/mailchimp.md), [Monzo](examples/real/monzo.md), [Oatly](examples/real/oatly.md), [PureGym](examples/real/puregym.md), [Who Gives A Crap](examples/real/who-gives-a-crap.md). Each has a dated prediction, and each says what could not be read. Independent examples, not endorsed by these companies.
+
+An extract from the fictional sample's ledger:
 
 | ID | Claim | Class | Evidence | Search boundary |
 |---|---|---|---|---|
@@ -134,6 +136,7 @@ skills/reverse-engineering-marketing/
     gtm_scan.py            tags configured in public GTM containers
     check_report.py        checks that every claim points to evidence
 examples/sample-report.md  full sample report (fictional)
+examples/real/             ten real companies, quick depth, 2026-12-31
 evals/scenarios.md         test prompts and expected behaviour
 tests/                     unit tests for the scripts
 ```
